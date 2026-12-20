@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=guillaume-dep&label=Profile%20views&color=0e75b6&style=flat" alt="guillaume-dep" />
 </p>
 
-- 🔭 I'm currently working on [Water Polo Team Manager](https://github.com/guillaume-dep/water-polo-team-manager), a full-stack PWA with a secured REST API (JWT, roles, OWASP ZAP)
+- 🔭 I'm currently working on [Water Polo Team Manager](https://github.com/guillaume-dep/water-polo-team-manager), a full-stack PWA with a secured REST API
 
 - 🎓 Third-year Computer Science and Business Management student (MIAGE track), looking for a 12-week internship starting April 19, 2027 in full-stack / Java development or functional analysis. Open to a work-study Master's in 2027
 
